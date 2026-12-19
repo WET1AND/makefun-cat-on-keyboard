@@ -1,4 +1,4 @@
-// Revision after render check: 1024 square, under 1 MiB, kept.
+// Revision after render check: 1024 square, 244579 bytes, kept.
 // Entry: cat caught on the keyboard, denying everything.
 // One square image, close-up, reads at thumbnail size.
 // The chubby orange tabby sits directly on the keys with
